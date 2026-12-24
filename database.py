@@ -13,7 +13,7 @@ class Database:
             "dbname": cfg.get("database", "dbname"),
             "user": cfg.get("database", "user"),
             "password": cfg.get("database", "password"),
-            "client_encoding": "UTF8",  # <-- добавить
+            "client_encoding": "UTF8",
         }
         self.conn = None
 
